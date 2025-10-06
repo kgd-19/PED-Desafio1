@@ -1,0 +1,6 @@
+C:\Users\kelvi\Universidad\Ciclo 2 2025\PED\Desafio 1\Core\bin\Debug\Core.dll
+C:\Users\kelvi\Universidad\Ciclo 2 2025\PED\Desafio 1\Core\bin\Debug\Core.pdb
+C:\Users\kelvi\Universidad\Ciclo 2 2025\PED\Desafio 1\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Users\kelvi\Universidad\Ciclo 2 2025\PED\Desafio 1\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Users\kelvi\Universidad\Ciclo 2 2025\PED\Desafio 1\Core\obj\Debug\Core.dll
+C:\Users\kelvi\Universidad\Ciclo 2 2025\PED\Desafio 1\Core\obj\Debug\Core.pdb
